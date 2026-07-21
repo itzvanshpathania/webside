@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goldenspoon.com/sitemap.xml
+
+# Golden Spoon Restaurant
+# https://goldenspoon.com
